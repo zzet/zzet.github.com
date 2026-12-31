@@ -23,3 +23,5 @@ You or your company can make a one-time contribution or sponsor Gortex monthly.
 
 Thanks,\
 Andrey
+
+{{< sponsors >}}

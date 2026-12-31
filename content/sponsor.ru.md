@@ -23,3 +23,5 @@ sharingLinks: false
 
 Спасибо!\
 Андрей
+
+{{< sponsors >}}
