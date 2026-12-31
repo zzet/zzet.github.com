@@ -9,12 +9,11 @@ mainSections = ["git", "posts", "archive"]
 [params.author]
 name = "Андрей Куманяев"
 image = "img/author.jpeg"
-headline = "Нет предела совершенству"
+headline = "Руководитель инженерных команд и автор Gortex"
 bio = ""
 links = [
-    { twitter = "https://twitter.com/username" },
     { github = "https://github.com/zzet" },
-    { x = "https://x.com/zzetorg" }, 
+    { x-twitter = "https://x.com/zzetorg" },
     { reddit = "https://www.reddit.com/user/zzet/" },
     { linkedin = "https://www.linkedin.com/in/andrey-kumanyaev/" },
     { telegram = "https://t.me/+eloRreA-VrUwNzli" }

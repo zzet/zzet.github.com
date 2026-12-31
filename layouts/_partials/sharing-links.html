@@ -1,3 +1,8 @@
+{{ if and .IsPage (eq .Section "gortex") }}
+  <aside class="prose mt-6 border-t border-neutral-300 pt-3 dark:prose-invert dark:border-neutral-600">
+    <p>{{ i18n "gortex.support" | markdownify }}</p>
+  </aside>
+{{ end }}
 {{ with .Params.sharingLinks | default (.Site.Params.article.sharingLinks | default false) }}
   {{ $links := hugo.Data.sharing }}
   <section class="flex flex-row flex-wrap justify-center pt-4 text-xl">

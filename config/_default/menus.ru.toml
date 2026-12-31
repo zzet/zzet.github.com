@@ -45,6 +45,11 @@
     icon = "search"
 
 [[footer]]
+  name = "Поддержать проект"
+  pageRef = "sponsor"
+  weight = 10
+
+[[footer]]
   name = "Архив"
   pageRef = "archive"
   weight = 20

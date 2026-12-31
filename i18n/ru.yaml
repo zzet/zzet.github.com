@@ -1,3 +1,5 @@
+gortex:
+  support: "Я разрабатываю [Gortex](https://gortex.dev/) и пишу о том, как он устроен. Если Gortex помог вам разобраться в коде, можно [поддержать мою работу](https://github.com/sponsors/zzet?metadata_campaign=blog_ru) или [поставить звезду на GitHub](https://github.com/zzet/gortex)."
 cookie:
   notice: "Мы используем Google Analytics для анализа трафика. Данные помогают улучшать сайт и не передаются третьим лицам."
   more: "Политика конфиденциальности"

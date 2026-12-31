@@ -3,13 +3,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="{{ .Site.Params.defaultThemeColor | default "#ffffff" }}" />
   {{/* Title */}}
-  {{ if .IsHome -}}
-    <title>{{ .Site.Title | emojify }}</title>
-    <meta name="title" content="{{ .Site.Title | emojify }}" />
-  {{- else -}}
-    <title>{{ .Title | emojify }} &middot; {{ .Site.Title | emojify }}</title>
-    <meta name="title" content="{{ .Title | emojify }} &middot; {{ .Site.Title | emojify }}" />
-  {{- end }}
+  <title>{{ .Title | emojify }} &middot; {{ .Site.Title | emojify }}</title>
+  <meta name="title" content="{{ .Title | emojify }} &middot; {{ .Site.Title | emojify }}" />
   {{/* Asset bundles */}}
   {{ $assets := newScratch }}
   {{ $algorithm := .Site.Params.fingerprintAlgorithm | default "sha256" }}
@@ -93,6 +88,13 @@
   {{ end }}
   {{ if .Params.canonicalUrl }}
     <link rel="canonical" href="{{ .Params.canonicalUrl }}" />
+  {{ else if and (or .IsSection (eq .Kind "term")) .Pages }}
+    {{/* Hugo caches the first pagination call. Match Congo's list and term templates. */}}
+    {{ $pages := .Pages }}
+    {{ if .Params.groupByYear | default (.Site.Params.list.groupByYear | default true) }}
+      {{ $pages = .Pages.GroupByDate "2006" }}
+    {{ end }}
+    <link rel="canonical" href="{{ (.Paginate $pages).URL | absURL }}" />
   {{ else }}
     <link rel="canonical" href="{{ .Permalink }}" />
   {{ end }}
@@ -129,6 +131,21 @@
   {{ partial "twitter_cards.html" . }}
   {{/* Schema */}}
   {{ partial "schema.html" . }}
+  {{ if and .IsSection (eq .RelPermalink ("gortex/" | relLangURL)) }}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Gortex",
+        "url": "https://gortex.dev/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "author": { "@type": "Person", "name": {{ .Site.Params.author.name }}, "url": "https://github.com/zzet" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  {{ end }}
   {{/* Me */}}
   {{ with .Site.Language.Params.Author.name }}
     <meta name="author" content="{{ . }}" />

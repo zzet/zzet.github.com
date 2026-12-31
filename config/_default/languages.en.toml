@@ -7,7 +7,7 @@ title = "Andrey Kumanyaev"
 [params.author]
 name = "Andrey Kumanyaev"
 image = "img/kdauthor.jpeg"
-headline = "No Limit to Perfection"
+headline = "Engineering manager and creator of Gortex"
 bio = "Senior Engineering Manager @ Vio.com | Leading & Building High-Performance Teams & Scaling High-Load Platforms | Golang, ML, AWS, passionate about Rust"
 links = [
     # { twitter = "https://twitter.com/zzetorg" },

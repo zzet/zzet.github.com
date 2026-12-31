@@ -22,6 +22,10 @@ My background is rooted in the "Player-Coach" mentality: I believe effective tec
 
 My technical expertise spans Golang, Rust, Ruby, Elixir, Erlang, and Python. I'm comfortable working with AWS and on-premises setups. I thrive on mentoring high-performance teams, optimizing processes, and driving innovation in fast-paced environments.
 
+## Open source
+
+I maintain [Gortex](https://gortex.dev/) and write about [how it works]({{< relref "/gortex" >}}). If you use it, here’s [how you can support my work]({{< relref "/sponsor" >}}).
+
 # What is this Site?
 
 I started zzet.org as a place to keep my own writings, initially just articles I'd written for other purposes.

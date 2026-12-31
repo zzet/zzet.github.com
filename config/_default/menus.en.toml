@@ -40,6 +40,11 @@
     icon = "search" 
 
 [[footer]]
+  name = "Sponsor my work"
+  pageRef = "sponsor"
+  weight = 10
+
+[[footer]]
   name = "Archive"
   pageRef = "archive"
   weight = 20

@@ -7,8 +7,8 @@
 robots = "all"
 
 homepage.layout = "profile"
-# Whether or not to display the recent articles list on the homepage.
-# homepage.showRecent = true 
+homepage.showRecent = true
+homepage.recentLimit = 3
 
 article.showDate = true
 article.showDateUpdated = true

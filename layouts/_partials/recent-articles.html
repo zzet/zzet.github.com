@@ -1,0 +1,10 @@
+{{ if .Site.Params.homepage.showRecent }}
+  {{/* Show a short selection without creating paginated copies of the homepage. */}}
+  {{ $articles := where .Site.RegularPages "Section" "in" (slice "posts" "gortex" "git") }}
+  <div class="mx-auto max-w-prose">
+    <h2 class="mt-8 text-2xl font-extrabold">{{ i18n "shortcode.recent_articles" }}</h2>
+    {{ range first .Site.Params.homepage.recentLimit $articles.ByDate.Reverse }}
+      {{ partial "article-link.html" . }}
+    {{ end }}
+  </div>
+{{ end }}
