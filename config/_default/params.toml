@@ -7,8 +7,7 @@
 robots = "all"
 
 homepage.layout = "profile"
-homepage.showRecent = true
-homepage.recentLimit = 3
+homepage.showRecent = false
 
 article.showDate = true
 article.showDateUpdated = true
