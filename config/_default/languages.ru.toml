@@ -1,5 +1,5 @@
-languageCode = "ru"
-languageName = "Русский"
+locale = "ru"
+label = "Русский"
 weight = 1
 
 title = "Андрей Куманяев"

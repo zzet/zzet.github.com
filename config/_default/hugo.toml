@@ -1,5 +1,5 @@
 baseURL = "https://zzet.org/"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 
 theme = ["congo"]
